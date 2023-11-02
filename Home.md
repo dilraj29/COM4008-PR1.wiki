@@ -6,5 +6,7 @@ after completing the concept idea of how the structure will look like , we swift
 
 we then worked on item in the maze such as coins, traps, health , time and health potions. the difficult part in this stage was to make the images appear on the screen, we fixed this by adding the images to assets and using the draw function.
 
+after completing all these different stage we simply added a main game menu and we now have a working game!
+
 
   
